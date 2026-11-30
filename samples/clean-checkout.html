@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- Sample file for checkout-skimmer-scan tests and operator training.
+     A clean checkout page: strict CSP with an exact connect-src,
+     first-party scripts only, a plain payment form, and a small
+     inline formatting helper with no outbound channel. The checker
+     should report NO PATTERNS FOUND on the supplied file. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'; frame-ancestors 'none'">
+  <title>Checkout - Example Retail</title>
+  <script src="/assets/checkout.js"></script>
+  <script src="/assets/payments.js"></script>
+</head>
+<body>
+  <h1>Checkout</h1>
+  <form id="payment-form" method="post" action="/pay">
+    <label>Card number
+      <input id="card-number" name="card-number" autocomplete="cc-number">
+    </label>
+    <label>Expiry
+      <input id="cc-exp" name="cc-exp" autocomplete="cc-exp">
+    </label>
+    <label>Security code
+      <input id="cvv" name="cvv" autocomplete="cc-csc">
+    </label>
+    <button type="submit">Pay</button>
+  </form>
+  <script>
+    var num = document.getElementById("card-number");
+    num.addEventListener("input", function () {
+      num.value = num.value.replace(/[^\d]/g, "");
+    });
+  </script>
+</body>
+</html>
