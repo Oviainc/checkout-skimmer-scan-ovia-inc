@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This repository carries the checkout skimmer scan, built by OVIA: a local, offline, defensive detection checker for the checkout skimmer published by InfoHawk on November 27, 2026. The store operator runs it over saved checkout page HTML and local script files, and it reports the indicator strings and code shapes of the published case. Detection side only, on the operator's own files.
 
