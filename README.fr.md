@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tout le monde, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite la technologie pour tout le monde, dans tout domaine : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 Ce dépôt contient le balayage d'écumeurs de paiement, construit par OVIA : un vérificateur de détection défensif, local et hors ligne, pour l'écumeur de paiement publié par InfoHawk le 27 novembre 2026. L'opérateur de la boutique l'exécute sur le HTML de pages de paiement enregistrées et des fichiers de scripts locaux, et il signale les chaînes indicatrices et les formes de code du cas publié. Côté détection uniquement, sur les fichiers propres à l'opérateur.
 
