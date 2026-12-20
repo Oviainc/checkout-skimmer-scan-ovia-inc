@@ -1,5 +1,28 @@
 # Checkout Skimmer Scan, an OVIA original
 
+Scan checkout page files for WebRTC payment skimmer code and card theft indicators, built from the Black Friday 2026 skimmer case.
+
+Sample output, on the bundled poisoned samples (trimmed):
+
+```text
+Checkout skimmer scan -- case: InfoHawk, Nov 27, 2026
+Files scanned: 2
+  - samples/poisoned-checkout.html
+  - samples/poisoned-skimmer.js
+
+Findings: 22
+[CRITICAL] known-indicators -- samples/poisoned-checkout.html
+  Published indicator string present: KghRtc (InfoHawk, Nov 27, 2026).
+  Evidence: line 37: var channelLabel = "KghRtc";
+[CRITICAL] webrtc-exfiltration-shape -- samples/poisoned-skimmer.js
+  RTCPeerConnection with createDataChannel in a checkout script. A WebRTC data channel moves data outside HTTP monitoring and outside CSP connect-src -- the exfiltration channel of the published case.
+  Evidence: line 22: var channel = pc.createDataChannel("KghRtc");
+
+VERDICT: INDICATORS FOUND
+```
+
+Run it: `python3 skimmer_scan.py samples/poisoned-checkout.html samples/poisoned-skimmer.js`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
